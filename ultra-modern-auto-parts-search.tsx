@@ -191,7 +191,7 @@ export default function UltraModernAutoPartsSearch() {
   ]
 
   const handleBusinessRedirect = () => {
-    window.location.href = "http://localhost:3000/"
+    window.location.href = "http://13.233.124.173:3000/"
   }
 
   return (
